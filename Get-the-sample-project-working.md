@@ -1,1 +1,1 @@
-# Get the sample project working
+(placeholder)

@@ -44,9 +44,9 @@ The [Config.xml](https://github.com/OmaticSoftware/Omatic.DeploySample/blob/mast
 
 * **SqlParameters** - Optional parameters that will be replaced in any SQL script containing the parameter.  For example, a SQL script with a parameter "update dbo.SOMETABLE set VALUE = '$(SomeValue)'" will have '$(SomeValue)' replaced by the value 'ReplacementValue' if the following SqlParameters item is included (note $ sign must be escaped to avoid being treated as an MSBuild property):
 
-    <SqlParameters Include="true">
-      <name>%24(SomeValue)</name>
-      <value>ReplacementValue</value>
-    </SqlParameters>
+    &lt;SqlParameters Include="true"&gt;
+      &lt;name&gt;%24(SomeValue)&lt;/name&gt;
+      &lt;value&gt;ReplacementValue&lt;/value&gt;
+    &lt;/SqlParameters&gt;
 
 * **SqlFile** - SQL file to be executed.  If there are any SqlParameters items, the values they contain will be replaced in the SQL files.

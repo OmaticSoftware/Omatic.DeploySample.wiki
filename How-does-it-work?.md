@@ -36,9 +36,9 @@ The [Config.xml](https://github.com/OmaticSoftware/Omatic.DeploySample/blob/mast
 
 * **CatalogItem** - MSBuild item referring to package file to load.  This item contains [item metadata](https://msdn.microsoft.com/en-us/library/ms171453.aspx?f=255&mspperror=-2147217396#Anchor_5) for "<SourceInfo>", which refers to the assembly file containing the package file.
 
-* **PreRevisionAssembly - MSBuild item referring to revision file to be loaded BEFORE customizations are loaded.
+* **PreRevisionAssembly** - MSBuild item referring to revision file to be loaded BEFORE customizations are loaded.
 
-* **PostRevisionAssembly - MSBuild item referring to revision file to be loaded AFTER customizations are loaded.
+* **PostRevisionAssembly** - MSBuild item referring to revision file to be loaded AFTER customizations are loaded.
 
 * **SystemRole** - MSBuild item referring to system role to load.
 

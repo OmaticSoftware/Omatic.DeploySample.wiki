@@ -2,12 +2,6 @@
 
 This section breaks down the different components that make this work.  If you want to implement something similar in your own CRM solution, this section should serve as a reference for implementing the different parts.  
 
-## Post-build event
-
-A [post-build event](https://msdn.microsoft.com/en-us/library/ms165412.aspx) is used to execute the [CustomPackage.proj](https://github.com/OmaticSoftware/Omatic.DeploySample/blob/master/Omatic.Deploy/CustomPackage.proj) MSBuild file, which packages up all files from the Config.xml file into a single archive.
-
-![](https://raw.githubusercontent.com/OmaticSoftware/Omatic.DeploySample/master/Docs/VS_PostBuildEvent.png)
-
 ### Config.xml file
 
 The [Config.xml](https://github.com/OmaticSoftware/Omatic.DeploySample/blob/master/Omatic.Deploy/Config.xml) file is what provides the packaging and deployment code with details on what is to be packaged and deployed.  A few important things to note from this file:

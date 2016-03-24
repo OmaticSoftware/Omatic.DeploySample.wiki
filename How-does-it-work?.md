@@ -15,5 +15,5 @@ The "Omatic.Deploy" project is responsible for packaging the customization compo
 
 ## Customization Installation
 
-* CustomInstall.proj MSBuild file
+* [CustomInstall.proj MSBuild file](https://github.com/OmaticSoftware/Omatic.DeploySample/wiki/CustomInstall.proj-MSBuild-file)
 * CustomizationUninstall.ps1

@@ -21,7 +21,16 @@ Targets are specified in the (CustomInstall.proj)[https://github.com/OmaticSoftw
     * If the “OverwriteDB” MSBuild property is set to “true”, sets target DB (using property “Platform_SQLServerDatabaseName”) to single user mode to kick out any active users that might prevent a DB restore.
     * Restores database using a combination of the MSBuild properties “Platform_SQLServerDatabaseName” for database name, “Platform_TemplateDBPath” for DB backup file path, “Platform_SQLServerDataPath” for DB data file restore path, “Platform_SQLServerLogPath” for DB log file restore path.
     * Changes DB owner to ‘sa’ (to avoid problems with using a domain account for DB owner)
-
-
+* **ConfigureDB** 
+    * Sets DB recovery model to “Simple” unless “UseFullRecoveryModel” MSBuild property is set to “true” (in which case it would be set to “Full”).  
+    * Drops all Windows users and groups from newly restored DB.
+    * Runs “AddUsers” bbAppFx.Config.exe task (adds correct database users)
+    * If DB revisions are necessary on the newly restored DB, runs DB revisions.
+    * Adds currently executing user as a CRM system admin.
+* **ConfigureReportServer** - Runs “ConfigureReportServer” bbAppFx.Config.exe task.  Follows this with “ResetWebApp” bbAppFx.Config.exe task.
+* **LoadCustomizations** - all revision and package files are pulled from (Config.xml)[https://github.com/OmaticSoftware/Omatic.DeploySample/blob/master/Omatic.Deploy/Config.xml)
+    * Runs “pre-customization” revisions
+    * Loads catalog items
+    * Runs “post-customization” revisions
 
 ### Properties/Items

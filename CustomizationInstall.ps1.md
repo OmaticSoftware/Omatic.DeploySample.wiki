@@ -11,7 +11,7 @@ This PowerShell script performs the following tasks listed below, logging all ac
     * SystemRole files -> bbappfx\MSBuild\Custom\SystemRole
     * MSBuild task files -> bbappfx\MSBuild\Custom\Tasks
     * Install support files ([Config.xml](https://github.com/OmaticSoftware/Omatic.DeploySample/wiki/Config.xml), [CustomInstall.proj](https://github.com/OmaticSoftware/Omatic.DeploySample/wiki/CustomInstall.proj-MSBuild-file), [CustomizationUninstall.ps1](https://github.com/OmaticSoftware/Omatic.DeploySample/wiki/CustomizationUninstall.ps1)) -> bbappfx\MSBuild\Custom
-5. Run CustomInstall.proj MSBuild file to install customizations
+5. Run [CustomInstall.proj](https://github.com/OmaticSoftware/Omatic.DeploySample/wiki/CustomInstall.proj-MSBuild-file) MSBuild file to install customizations
 
 ## Command line arguments
 

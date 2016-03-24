@@ -1,0 +1,3 @@
+The script [CustomizationUninstall.ps1](https://github.com/OmaticSoftware/Omatic.DeploySample/blob/master/Omatic.Deploy/CustomizationUninstall.ps1) is deployed along with other customization files in the CRM "bbappfx\MSBuild\Custom" folder.  This script is used to remove all customization files installed by the [CustomizationInstall.ps1](https://github.com/OmaticSoftware/Omatic.DeploySample/wiki/CustomizationInstall.ps1).
+
+When this script is executed, it will look for a local manifest file named "BBCRMCustomInstallManifest.txt" and, for each line in the file, will remove the filesystem item named on the line.  For directories listed in the manifest file, if the directory is not empty it will not be deleted.

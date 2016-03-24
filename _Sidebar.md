@@ -7,3 +7,4 @@
         * [CustomizationInstall.ps1](https://github.com/OmaticSoftware/Omatic.DeploySample/wiki/CustomizationInstall.ps1)
         * [DeployFiles.zip](https://github.com/OmaticSoftware/Omatic.DeploySample/wiki/DeployFiles.zip)
         * [CustomInstall.proj](https://github.com/OmaticSoftware/Omatic.DeploySample/wiki/CustomInstall.proj-MSBuild-file)
+        * [CustomizationUninstall.ps1](https://github.com/OmaticSoftware/Omatic.DeploySample/wiki/CustomizationUninstall.ps1)

@@ -8,9 +8,9 @@ The [Config.xml](https://github.com/OmaticSoftware/Omatic.DeploySample/blob/mast
 
 * **PkgHtmlForms** - this [MSBuild item](https://msdn.microsoft.com/en-us/library/ms171453.aspx) refers to HTML/CSS/JS files to be deployed to the "bbappfx\vroot\browser\htmlforms" folder.  Subdirectories are copied from the source "htmlforms" folders in the Visual Studio UI Model projects--e.g. if the source folder is "Omatic.DeploySample.UIModel\htmlforms\custom\OmaticDeploySampleAddDataForm.html", the "custom" subdirectory will be copied to "bbappfx\vroot\browser\htmlforms", resulting in a path of "bbappfx\vroot\browser\htmlforms\custom\OmaticDeploySampleAddDataForm.html".
 
-* **PkgRevisionDll** - MSBuild item referring to revision DLLs.  These will be copied to "bbappfx\MSBuild\Custom\RevisionDlls".
+* **PkgRevisionDll** - MSBuild item referring to revision DLLs.  These will be copied to "bbappfx\MSBuild\Custom\RevisionDlls".  More info on revisions is available at [bbdevnetwork.com](https://www.blackbaud.com/files/support/guides/infinitydevguide/infsdk-developer-help.htm#../Subsystems/bbdw-developer-help/content/conewwarehousestructurerevisionprocess.htm%3FTocPath%3DBlackbaud%2520Data%2520Warehouse|BBDW%2520Database%2520Revisions%2520Extensions|Database%2520Revisions%2520Process%2520for%2520BBDW%2520Database|_____0)
 
-* **PkgSystemRole** - MSBuild item referring to system role XML files.  These will be copied to "bbappfx\MSBuild\Custom\SystemRoles".
+* **PkgSystemRole** - MSBuild item referring to system role XML files.  These will be copied to "bbappfx\MSBuild\Custom\SystemRoles".  More info on revisions is available at [bbdevnetwork.com](https://www.blackbaud.com/files/support/guides/infinitydevguide/infsdk-developer-help.htm#../Subsystems/bbdw-developer-help/content/conewwarehousestructurerevisionprocess.htm%3FTocPath%3DBlackbaud%2520Data%2520Warehouse|BBDW%2520Database%2520Revisions%2520Extensions|Database%2520Revisions%2520Process%2520for%2520BBDW%2520Database|_____0)
 
 * **PkgSqlFile** - MSBuild item referring to SQL files to include.  These will be copied to "bbappfx\MSBuild\Custom\SQL".
 

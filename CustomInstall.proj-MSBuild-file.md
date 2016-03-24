@@ -32,5 +32,19 @@ Targets are specified in the [CustomInstall.proj](https://github.com/OmaticSoftw
     * Runs “pre-customization” revisions
     * Loads catalog items
     * Runs “post-customization” revisions
+* **LoadSystemRoles** - loads system role XML files.
+* **ExecuteSQL** - executes SQL files.
 
 ### Properties/Items
+
+The CustomInstall.proj file uses [MSBuild properties](https://msdn.microsoft.com/en-us/library/ms171458.aspx) and [MSBuild items](https://msdn.microsoft.com/en-us/library/ms171453.aspx) to determine values used when running targets.  These properties and items come from various places including:
+
+- The BB CRM "BlackbaudPlatform.xml" file under the CRM "bbappfx\MSBuild" folder.
+- The BB CRM "PlatformOptions.xml" file under the CRM "bbappfx\MSBuild" folder.
+- The [Config.xml](https://github.com/OmaticSoftware/Omatic.DeploySample/blob/master/Omatic.Deploy/Config.xml) file
+- A LocalConfig.xml file
+- Command-line arguments passed in to msbuild.exe
+
+To get a full list of properties and items used in the build process, use the "/v:diag" flag for msbuild.exe, for example:
+
+`msbuild.exe CustomInstall.proj /v:diag`

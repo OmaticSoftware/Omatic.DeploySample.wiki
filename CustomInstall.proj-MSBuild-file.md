@@ -1,4 +1,4 @@
-The "CustomInstall.proj" file should be located in your CRM "bbappfx\MSBuild\Custom" folder and is used to run the customization installation process.  The (CustomizationInstall.ps1)[https://github.com/OmaticSoftware/Omatic.DeploySample/wiki/CustomizationInstall.ps1] file will automatically execute this file, but it can also be manually executed (or executed by any other process that can start an MSBuild process).  
+The "CustomInstall.proj" file should be located in your CRM "bbappfx\MSBuild\Custom" folder and is used to run the customization installation process.  The [CustomizationInstall.ps1](https://github.com/OmaticSoftware/Omatic.DeploySample/wiki/CustomizationInstall.ps1) file will automatically execute this file, but it can also be manually executed (or executed by any other process that can start an MSBuild process).  
 
 ### Manual Execution
 To manually execute the CustomInstall.proj MSBuild process open a command-prompt (preferably a Visual Studio command prompt to ensure "msbuild.exe" is in your path).  To run the file use the following command, where "[Target]" is replaced with a valid build target (see next section):
@@ -9,11 +9,11 @@ Since this is a standard MSBuild file, all [MSBuild command line arguments](http
 
 ### Targets
 
-(MSBuild targets)[https://msdn.microsoft.com/en-us/library/ms171462.aspx] can be executed via the "/t:" command line argument.  For example, to execute the "Install" target you could use the following command:
+[MSBuild targets](https://msdn.microsoft.com/en-us/library/ms171462.aspx) can be executed via the "/t:" command line argument.  For example, to execute the "Install" target you could use the following command:
 
 `msbuild.exe CustomInstall.proj /t:Install`
 
-Targets are specified in the (CustomInstall.proj)[https://github.com/OmaticSoftware/Omatic.DeploySample/blob/master/Omatic.Deploy/CustomInstall.proj] file by <Target> tags.  The following targets are available:
+Targets are specified in the [CustomInstall.proj](https://github.com/OmaticSoftware/Omatic.DeploySample/blob/master/Omatic.Deploy/CustomInstall.proj) file by <Target> tags.  The following targets are available:
 
 * **Install** - this target only exists to call the following other targets: "LoadCustomizations", "LoadSystemRoles",  and "ExecuteSQL".
 * **InstallWithRestore** - this target only exists to call the following other targets: "RestoreDB", "ConfigureDB", "CustomConfigureReportServer", and "Install"

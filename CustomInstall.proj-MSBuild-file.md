@@ -28,7 +28,7 @@ Targets are specified in the [CustomInstall.proj](https://github.com/OmaticSoftw
     * If DB revisions are necessary on the newly restored DB, runs DB revisions.
     * Adds currently executing user as a CRM system admin.
 * **ConfigureReportServer** - Runs “ConfigureReportServer” bbAppFx.Config.exe task.  Follows this with “ResetWebApp” bbAppFx.Config.exe task.
-* **LoadCustomizations** - all revision and package files are pulled from (Config.xml)[https://github.com/OmaticSoftware/Omatic.DeploySample/blob/master/Omatic.Deploy/Config.xml)
+* **LoadCustomizations** - all revision and package files are pulled from [Config.xml](https://github.com/OmaticSoftware/Omatic.DeploySample/blob/master/Omatic.Deploy/Config.xml)
     * Runs “pre-customization” revisions
     * Loads catalog items
     * Runs “post-customization” revisions

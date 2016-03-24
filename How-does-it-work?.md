@@ -11,7 +11,7 @@ The "Omatic.Deploy" project is responsible for packaging the customization compo
 ## CustomizationPackage.zip File
 
 * [CustomizationInstall.ps1](https://github.com/OmaticSoftware/Omatic.DeploySample/wiki/CustomizationInstall.ps1)
-* DeployFiles.zip
+* [DeployFiles.zip](https://github.com/OmaticSoftware/Omatic.DeploySample/wiki/DeployFiles.zip)
 
 ## Customization Installation
 

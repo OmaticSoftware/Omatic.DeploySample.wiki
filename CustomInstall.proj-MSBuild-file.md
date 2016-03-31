@@ -29,9 +29,9 @@ Targets are specified in the [CustomInstall.proj](https://github.com/OmaticSoftw
     * Adds currently executing user as a CRM system admin.
 * **ConfigureReportServer** - Runs “ConfigureReportServer” bbAppFx.Config.exe task.  Follows this with “ResetWebApp” bbAppFx.Config.exe task.
 * **LoadCustomizations** - all revision and package files are pulled from [Config.xml](https://github.com/OmaticSoftware/Omatic.DeploySample/blob/master/Omatic.Deploy/Config.xml)
-    * Runs “pre-customization” revisions
+    * Runs “pre-customization” revisions ([more info on revisions here](https://www.blackbaud.com/files/support/guides/infinitydevguide/infsdk-developer-help.htm#../Subsystems/bbdw-developer-help/content/cochbbdwdatabaserevisions.htm%3FTocPath%3DBlackbaud%2520Data%2520Warehouse%7CBBDW%2520Database%2520Revisions%2520Extensions%7C_____0))
     * Loads catalog items
-    * Runs “post-customization” revisions
+    * Runs “post-customization” revisions ([more info on revisions here](https://www.blackbaud.com/files/support/guides/infinitydevguide/infsdk-developer-help.htm#../Subsystems/bbdw-developer-help/content/cochbbdwdatabaserevisions.htm%3FTocPath%3DBlackbaud%2520Data%2520Warehouse%7CBBDW%2520Database%2520Revisions%2520Extensions%7C_____0))
 * **LoadSystemRoles** - loads system role XML files.
 * **ExecuteSQL** - executes SQL files.
 

@@ -4,13 +4,13 @@ If you have Git installed (in particular see [GitHub for Visual Studio](https://
 
 ## Build the solution
 
-_This was built and tested with Visual Studio 2015 and BB CRM 4.0 SP6, please log an [issue](https://github.com/OmaticSoftware/Omatic.DeploySample/issues) if you run into problems with other versions._
+_This was built and tested with Visual Studio 2017 and BB CRM 4.0 SP19, please log an [issue](https://github.com/OmaticSoftware/Omatic.DeploySample/issues) if you run into problems with other versions._
 
-After downloading and opening the solution in Visual Studio, build the solution (via Build->Build Solution).  If the build does not succeed feel free to log an [issue](https://github.com/OmaticSoftware/Omatic.DeploySample/issues) outlining the problem.  Assuming the build succeeds, go to the "Omatic.Deploy" project folder (right-click on "Omatic.Deploy" in Solution Explorer and select "Open Folder in File Explorer").  In the output folder (bin/Debug by default) there should be a file named "CustomizationPackage.zip".
+After downloading and opening the solution in Visual Studio, build the solution (via Build->Build Solution).  If the build does not succeed feel free to log an [issue](https://github.com/OmaticSoftware/Omatic.DeploySample/issues) outlining the problem.  Assuming the build succeeds, go to the "Omatic.Deploy" project folder (right-click on "Omatic.Deploy" in Solution Explorer and select "Open Folder in File Explorer").  In the output folder (bin/Debug by default) there should be a file named "OmaticCustomizationPackage_1.0.0.0.zip".
 
 ## Unpack the customization package
 
-After copying the "CustomizationPackage.zip" file to a folder in your target environment, extract the files to a folder.  
+After copying the "OmaticCustomizationPackage_1.0.0.0.zip" file to a folder in your target environment, extract the files to a folder.  
 
 ## Run CustomizationInstall.ps1
 
@@ -22,7 +22,7 @@ There is a file named "CustomizationInstall.ps1" included with the contents extr
 
 ![PowerShell command](https://raw.githubusercontent.com/OmaticSoftware/Omatic.DeploySample/master/Docs/PS_ExecuteCustomizationInstall.png)
 
-If you aren't running as an administrator you will be prompted to run as admin--this is because the script copies files to your Blackbaud installation folder, which typically does not allow non-admins to make changes.  
+You will typically want to run this as an administrator because the script copies files to your Blackbaud installation folder, which typically requires admin-level permissions.
 
 After installing customizations and configurations, by default the MSBuild window will pause and wait for user input so an end-user can verify successful installation or review error messages, if necessary:
 

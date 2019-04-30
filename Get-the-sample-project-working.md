@@ -30,6 +30,6 @@ After installing customizations and configurations, by default the MSBuild windo
 
 ![MsBuild pause](https://raw.githubusercontent.com/OmaticSoftware/Omatic.DeploySample/master/Docs/PS_MSBuildPause.png)
 
-To verify installation you should be able to open BB CRM and view a new functional area "Omatic Deploy Sample":
+To verify installation you should be able to open BB CRM and view a new task in the "Administration" section:
 
 ![New functional area](https://raw.githubusercontent.com/OmaticSoftware/Omatic.DeploySample/master/Docs/CRM_CustomizationFA.png)

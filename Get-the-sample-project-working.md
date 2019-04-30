@@ -18,11 +18,13 @@ _This script was built and tested using PowerShell 4.0 (included with Windows 8.
 
 Note your Windows environment must be configured to allow script execution--see (this page)[https://github.com/OmaticSoftware/Omatic.DeploySample/wiki/CustomizationInstall.ps1---ExecutionPolicy-and-Alternatives]  for more information on allowing script execution and alternatives if you choose not to allow this in your installation environment.
 
-There is a file named "CustomizationInstall.ps1" included with the contents extracted from CustomizationPackage.zip .  You can run this script via the Windows PowerShell console (Start menu -> [type PowerShell] -> open Windows PowerShell).  To run "CustomizationInstall.sp1", use the command's full path at the prompt (be sure to include a ".\" prefix if you're already in the script's folder):
+There is a file named "CustomizationInstall.ps1" included with the contents extracted from CustomizationPackage.zip .  To run "CustomizationInstall.sp1", the recommendation is to execute via PowerShell prompt  (be sure to include a ".\" prefix if you're already in the script's folder):
 
 ![PowerShell command](https://raw.githubusercontent.com/OmaticSoftware/Omatic.DeploySample/master/Docs/PS_ExecuteCustomizationInstall.png)
 
-You will typically want to run this as an administrator because the script copies files to your Blackbaud installation folder, which typically requires admin-level permissions.
+You will typically want to run this via PowerShell command prompt as an administrator because the script copies files to your Blackbaud installation folder, which typically requires admin-level permissions.
+
+If you don't provide a "-InstanceName" parameter on the command line, you will be prompted for one.  This should reflect the name of the BBCRM instance, for environments with multiple instances installed.  Leave blank for the default instance.
 
 After installing customizations and configurations, by default the MSBuild window will pause and wait for user input so an end-user can verify successful installation or review error messages, if necessary:
 

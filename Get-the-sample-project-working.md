@@ -32,4 +32,4 @@ After installing customizations and configurations, by default the MSBuild windo
 
 To verify installation you should be able to open BB CRM and view a new task in the "Administration" section:
 
-![New functional area](https://raw.githubusercontent.com/OmaticSoftware/Omatic.DeploySample/master/Docs/CRM_CustomizationFA.png)
+![New task](https://raw.githubusercontent.com/OmaticSoftware/Omatic.DeploySample/master/Docs/CRM_CustomizationFA.png)

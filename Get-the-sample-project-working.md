@@ -14,8 +14,6 @@ After copying the "OmaticCustomizationPackage_1.0.0.0.zip" file to a folder in y
 
 ## Run CustomizationInstall.ps1
 
-_This script was built and tested using PowerShell 4.0 (included with Windows 8.1+ and Windows Server 2012 R2+).  PowerShell 5.0 or greater should work fine, but if you have an earlier version you will need to [install PowerShell 4.0](http://social.technet.microsoft.com/wiki/contents/articles/21016.how-to-install-windows-powershell-4-0.aspx)_
-
 Note your Windows environment must be configured to allow script execution--see (this page)[https://github.com/OmaticSoftware/Omatic.DeploySample/wiki/CustomizationInstall.ps1---ExecutionPolicy-and-Alternatives]  for more information on allowing script execution and alternatives if you choose not to allow this in your installation environment.
 
 There is a file named "CustomizationInstall.ps1" included with the contents extracted from CustomizationPackage.zip .  To run "CustomizationInstall.sp1", the recommendation is to execute via PowerShell prompt  (be sure to include a ".\" prefix if you're already in the script's folder):
